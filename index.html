@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Çınar Turizm</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            line-height: 1.6;
+            color: #333;
+        }
+
+        header {
+            background-color: #004aad;
+            color: white;
+            padding: 1rem;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #f4f4f4;
+            padding: 1rem;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #004aad;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #007bff;
+        }
+
+        section {
+            padding: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .hero {
+            background: url('hero-image.jpg') center/cover no-repeat;
+            height: 400px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+            background: rgba(0, 0, 0, 0.5);
+            padding: 1rem;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        footer {
+            background-color: #004aad;
+            color: white;
+            text-align: center;
+            padding: 1rem;
+            position: relative;
+            bottom: 0;
+            width: 100%;
+        }
+
+        @media (max-width: 768px) {
+            nav ul {
+                flex-direction: column;
+                text-align: center;
+                gap: 1rem;
+            }
+
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Çınar Turizm</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#anasayfa">Anasayfa</a></li>
+            <li><a href="#hakkimizda">Hakkımızda</a></li>
+            <li><a href="#hizmetlerimiz">Hizmetlerimiz</a></li>
+            <li><a href="#belgelerimiz">Belgelerimiz</a></li>
+            <li><a href="#iletisim">İletişim</a></li>
+        </ul>
+    </nav>
+
+    <section id="anasayfa" class="hero">
+        <h1>Çınar Turizm'e Hoş Geldiniz</h1>
+    </section>
+    <section>
+        <h2>Hoş Geldiniz</h2>
+        <p>[Buraya Anasayfa için 1-2 paragraflık metin eklenecek.]</p>
+        <p>[İkinci paragraf metni buraya eklenecek.]</p>
+    </section>
+
+    <section id="hakkimizda">
+        <h2>Hakkımızda</h2>
+        <p>[Buraya Hakkımızda için 1-2 paragraflık metin eklenecek.]</p>
+        <p>[İkinci paragraf metni buraya eklenecek.]</p>
+    </section>
+
+    <section id="hizmetlerimiz">
+        <h2>Hizmetlerimiz</h2>
+        <p>[Buraya Hizmetlerimiz için 1-2 paragraflık metin eklenecek.]</p>
+        <p>[İkinci paragraf metni buraya eklenecek.]</p>
+        <div class="gallery">
+            <img src="image1.jpg" alt="Hizmet 1">
+            <img src="image2.jpg" alt="Hizmet 2">
+            <img src="image3.jpg" alt="Hizmet 3">
+            <img src="image4.jpg" alt="Hizmet 4">
+            <img src="image5.jpg" alt="Hizmet 5">
+            <img src="image6.jpg" alt="Hizmet 6">
+        </div>
+    </section>
+
+    <section id="belgelerimiz">
+        <h2>Belgelerimiz</h2>
+        <p>[Buraya Belgelerimiz için 1-2 paragraflık metin eklenecek.]</p>
+        <p>[İkinci paragraf metni buraya eklenecek.]</p>
+    </section>
+
+    <section id="iletisim">
+        <h2>İletişim</h2>
+        <p>[Buraya İletişim için 1-2 paragraflık metin eklenecek.]</p>
+        <p>[İkinci paragraf metni buraya eklenecek.]</p>
+        <p>Email: <a href="mailto:info@cinarturizm.com">info@cinarturizm.com</a></p>
+        <p>Telefon: [Telefon numarası buraya eklenecek]</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Çınar Turizm. Tüm hakları saklıdır.</p>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('nav a').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href').substring(1);
+                const targetSection = document.getElementById(targetId);
+                targetSection.scrollIntoView({ behavior: 'smooth' });
+            });
+        });
+    </script>
+</body>
+</html>
